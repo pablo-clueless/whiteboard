@@ -1,2 +1,3 @@
 HANDOFF.md
-.env
+config.bat
+node_modules
